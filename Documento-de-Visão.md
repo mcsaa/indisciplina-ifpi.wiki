@@ -34,12 +34,18 @@ Delimitar as características do projeto. Descrever do que se trata,deixando cla
 
 # 5. Recursos do Produto(Funcionalidades)
 
-# 6. Restrições 
+# 6. Casos de Uso
 
-## 6.1 Restrições de Design
+## 6.1 Diagrama de Casos de Uso
 
-## 6.2 Restrições de Segurança
+## 6.2 Fluxo de Casos de Uso
 
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+# 7. Restrições 
+
+## 7.1 Restrições de Design
+
+## 7.2 Restrições de Segurança
+
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
 
 
