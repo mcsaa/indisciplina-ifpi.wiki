@@ -13,9 +13,19 @@ Delimitar as características do projeto. Descrever do que se trata,deixando cla
 ## 2.2 Problemas a serem resolvidos
 |Problema|Descrição|
 |---|---|
-|||
+
 
 # 3. Descrição da Parte Interessada e do Usuário
+## 3.1 Resumo das Partes Interessadas
+|Nome|Descrição|Função|
+|---|---| ---|
+|Time de Gerenciamento |Grupo de alunos de APS do IFPI-Campus Angical|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
+
+## 3.2 Resumo dos Usuários
+|Nome|Descrição|
+|---|---|
+|Alunos|Ter acesso as INFRAÇÕES DISCIPLINARES.|
+
 
 # 4. Visão Geral do Produto
 ## 4.1 Perspectiva do Produto
